@@ -194,11 +194,8 @@ scoreboard players set [Headspace] hs.tools.StorageIndex 1
 execute unless data storage headspace:datapack pack.initialized run function headspace:backend/pack/initialize
 
 # Runs any update code for new version of datapack (one time), applies patches, and keeps record of previously loaded versions
-function headspace:backend/pack/update {major:1, minor:0, fix:3}
+function headspace:backend/pack/update {major:1, minor:0, fix:4}
 data modify storage headspace:datapack pack.changes set value '\
-* Fixed issue where fragment teleporting w/ friends does not always work the first time \n\
-* Fixed issue where forceloaded chunks are never unloaded after a bed teleport (my bad) \n\
-* Changed stress and sleep chat messages to never show if player stress is disabled \n\
-* Changed pack install/update chat alerts to not display to players by default (can be re-enabled with admin function) \n\
-* Some backend changes to how patching works \n\
+* Cleaned up deathbed implementation \n\
+* Added support for 26.4 \n\
 '
